@@ -19,5 +19,5 @@ Aim to create a map visualisation tool that is:
 
 ## Feature Extension Ideas (TBC)
 * Create a JSON editor like http://geojson.io/ to provide more control
-* Integrate with Field Campaigner / HOTOSM Export Tool
+* Integrate with Field Campaigner / HOT Export Tool
 * To extend the tool and make it easy for saving / sharing / editing / indexing visualizations, could explore developing a backend  
