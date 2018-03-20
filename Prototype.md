@@ -15,7 +15,7 @@
 
 ### Experiment 3
 * Imported sample OSM data (Singapore) from HOT Export Tool and added it to the map
-* Enable filtering by features 
 * Render icons for specific features
+* Enable filtering by features 
 
 ![exp3](https://i.imgur.com/OQxmbls.jpg)
