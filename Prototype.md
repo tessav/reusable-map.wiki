@@ -9,13 +9,13 @@
 * Imported sample OSM data (boalkhali) from HOT Export Tool and added it to the map
 * Created a sidebar filter for selecting layers to view
 * Overlay key information on map
-* Display popup with attributes that are present in properties 
+* Displayed popup with attributes that are present in properties 
 
 ![exp2](https://i.imgur.com/yNIiFNu.png)
 
 ### Experiment 3
 * Imported sample OSM data (Singapore) from HOT Export Tool and added it to the map
-* Render icons for specific features
-* Enable filtering by features 
+* Rendered icons for specific features
+* Enabled filtering by features 
 
 ![exp3](https://i.imgur.com/OQxmbls.jpg)
