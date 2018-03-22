@@ -8,8 +8,8 @@
 
 ## Approach
 Aim to create a map visualisation tool that is:
-* specific to humanitarian field data collection projects (substantially different from other tools like geojson.io) by focusing on POI features visualization (icons etc) and key campaign information 
-* simple to use and can potentially integrate with other HOTOSM tools
+* specific to humanitarian field data collection projects (substantially different from other tools like geojson.io) by focusing on OSM Tags visualization (icons etc) and key campaign information 
+* simple to use and can potentially integrate with other HOTOSM tools / websites
 * easily configured for common use cases (clear key stats for communicating results and showing impact)
 
 ## Technologies (TBC)
