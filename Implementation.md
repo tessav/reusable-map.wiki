@@ -8,7 +8,7 @@
 
 ## Approach
 Aim to create a map visualisation tool that is:
-* specific to field data collection projects by focusing on OSM Tags visualization (icons etc) and key campaign information 
+* specific to visualisation of field data collection projects by focusing on OSM Tags visualisation (icons, colours etc) and key campaign information 
 * simple to use and can potentially integrate with other HOTOSM tools / websites
 * easily configured for common use cases (clear key stats for communicating results and showing impact)
 
